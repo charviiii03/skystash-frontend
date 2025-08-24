@@ -1,13 +1,21 @@
+/* src/index.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  @apply bg-background text-text-primary;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* src/index.css */
+.input-class {
+  @apply w-full rounded-xl border border-slate-200 bg-white text-slate-900
+         placeholder:text-slate-400 shadow-sm
+         px-4 h-12
+         focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-cyan-400 transition;
+}
+/* Optional: a bit taller on large screens */
+@media (min-width: 1024px) {
+  .input-class { height: 52px; }
 }
